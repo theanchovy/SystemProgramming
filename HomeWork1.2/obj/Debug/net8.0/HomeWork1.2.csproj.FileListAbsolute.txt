@@ -1,0 +1,15 @@
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\HomeWork1.2.exe
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\HomeWork1.2.deps.json
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\HomeWork1.2.runtimeconfig.json
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\HomeWork1.2.dll
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\HomeWork1.2.pdb
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.AssemblyInfoInputs.cache
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.AssemblyInfo.cs
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.csproj.CoreCompileInputs.cache
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.dll
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\refint\HomeWork1.2.dll
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.pdb
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\HomeWork1.2.genruntimeconfig.cache
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\obj\Debug\net8.0\ref\HomeWork1.2.dll
+C:\Users\Сергей\source\repos\SystemProgramming\HomeWork1.2\bin\Debug\net8.0\SimpleMath.dll
